@@ -1,0 +1,1 @@
+[code try](http://wwww.lopliok.cz/square)
